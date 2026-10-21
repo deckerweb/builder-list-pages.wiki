@@ -11,4 +11,3 @@ Your pages. Your builders. One clear overview.
 Deine Seiten. Deine Builder. Alles im Blick.
 
 [Deutsch](Deutsch) · [Fragen nach Themen](FAQ-Deutsch) · [Changelog](Changelog-Deutsch)
-Welcome to the builder-list-pages wiki!
